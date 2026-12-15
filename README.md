@@ -175,7 +175,8 @@ $$R_A=7.2k\Omega$$
 
 
 ### SIMULATION OUTPUT AND GRAPH USING LT SPICE
-<img width="875" height="1299" alt="image" src="https://github.com/user-attachments/assets/a89881d4-434a-4f27-9f50-036188a8c82e" />
+<img width="1600" height="845" alt="image" src="https://github.com/user-attachments/assets/d867c9b8-5746-482a-9261-ee8f5e1da0c5" />
+
 
 
 ## RESULT:
