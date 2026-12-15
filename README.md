@@ -164,14 +164,20 @@ $$R_A=7.2k\Omega$$
 
 | Waveform | Amplitude (V) | TH (ms) | TL (ms) | Time Period (ms) | Frequency (Hz) |
 |---       |---            |---      |---      |---               |---             |
-|Output Waveform  |    4.48V      |   460ms    |   600ms      |      1.68kHz            |                |
-| Capacitor Waveform | 1.12V      |   460ms    |  600ms       |         1.68kHz         |                |
+|Output Waveform  |    4.48V      |   460ms    |   140ms      |      600ms            |     1.68kHz           |
+| Capacitor Waveform | 1.12V      |   460ms    |  1400ms       |      600ms         |       1.68kHz         |
 
 ---
 ## PRACTICAL GRAPH :
 
----
+
+<img width="875" height="1299" alt="image" src="https://github.com/user-attachments/assets/824f5950-d277-4d7c-9f5c-20e6c3adcfa5" />
+
+
 ### SIMULATION OUTPUT AND GRAPH USING LT SPICE
+<img width="875" height="1299" alt="image" src="https://github.com/user-attachments/assets/a89881d4-434a-4f27-9f50-036188a8c82e" />
+
+
 ## RESULT:
 Thus the Astable  multivibrator is designed using 555 Timer.
 
