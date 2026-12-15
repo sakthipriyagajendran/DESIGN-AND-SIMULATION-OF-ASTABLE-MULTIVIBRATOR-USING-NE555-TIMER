@@ -163,9 +163,9 @@ $$R_A=7.2k\Omega$$
 ### ASTABLE MULTIVIBRATOR:
 
 | Waveform | Amplitude (V) | TH (ms) | TL (ms) | Time Period (ms) | Frequency (Hz) |
-|---|---|---|---|---|---|
-| Output Waveform | | | | | |
-| Capacitor Waveform | | | | | |
+|---       |---            |---      |---      |---               |---             |
+|Output Waveform  |    4.48V      |   460ms    |   600ms      |      1.68kHz            |                |
+| Capacitor Waveform | 1.12V      |   460ms    |  600ms       |         1.68kHz         |                |
 
 ---
 ## PRACTICAL GRAPH :
